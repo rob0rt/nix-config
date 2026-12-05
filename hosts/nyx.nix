@@ -10,7 +10,9 @@
     email = "robertlynch2012@gmail.com";
   };
 
-  packages = { ... }: [];
+  packages = { pkgs, ... }: with pkgs; [
+    codex
+  ];
 
   programs = { llm-agents, ... }: {
     # Swiftly installed manually
