@@ -13,6 +13,9 @@
   packages = { pkgs, ... }: with pkgs; [
     codex
     swift
+    swiftPackages.swiftpm
+    pkg-config
+    ffmpeg
   ];
 
   programs = { llm-agents, ... }: {
