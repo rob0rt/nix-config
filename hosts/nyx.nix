@@ -12,14 +12,10 @@
 
   packages = { pkgs, ... }: with pkgs; [
     codex
+    swift
   ];
 
   programs = { llm-agents, ... }: {
-    # Swiftly installed manually
-    zsh.initContent = lib.mkOrder 1500 ''
-      . ~/.local/share/swiftly/env.sh
-    '';
-
     opencode = {
       enable = true;
       package = llm-agents.opencode;
